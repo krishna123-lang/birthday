@@ -27,7 +27,7 @@ body{
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url('img/after.png');
+  background-image: url('img/after1.png');
   background-size: cover;
   background-position: top;
   transform: scale(2);
